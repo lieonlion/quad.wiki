@@ -1,3 +1,9 @@
+# Tags are very Powerful
+
+Tags can be changed through datapacks, meaning any function here can added to any item in the game.
+
+Quad adds a bunch of new tags to give the player more control 
+
 ## Block tags
 
 located in `data/quad/tags/blocks` (.json files)
